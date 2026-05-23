@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="../CSS/index.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <header>
+        <div class="heading">
+            <h1>Dashboard</h1>
+            <h2 class="adminName"></h2>
+
+            <div class="div">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-bell"></i>
+                <i class="fa-regular fa-circle-user"></i>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="bar">
+
+    
+        <div class="sidenav">
+
+             <a href="../HTML/index.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="../HTML/enrollment.html"><i class="fa-solid fa-user-plus"></i> Enrollment</a>
+            <a href="../HTML/student.html"><i class="fa-solid fa-graduation-cap"></i> Users</a>
+            <a href="../HTML/blogs.html"><i class="fa-solid fa-blog"></i> Blogs</a>
+            <a href="../HTML/team.html"><i class="fa-solid fa-users"></i> Team</a>
+            <a href="../HTML/courses.html"><i class="fa-solid fa-book"></i> Courses</a>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="main">
+
+            <!-- ANALYTICS -->
+            <div class="analysis">
+
+                <div class="student box">
+                </div>
+
+                <div class="Courses box">
+                  
+                </div>
+
+                <div class="Enrollment box">
+                 
+                </div>
+
+                <div class="Revenue box">
+                    <h5>Total Revenue</h5>
+                    <hr>
+                    <p>RS.5000/-</p>
+                </div>
+
+                <div class="Teams box">
+                    
+                </div>
+
+                <div class="Blogs box">
+                    
+                </div>
+
+            </div>
+
+            <!-- TABLE SECTION -->
+            <div class="tables">
+
+                <div class="tableHeading">
+                    <h4>Courses</h4>
+                    <a href="./add-course.html">Add Course</a>
+                </div>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Sr#</th>
+                            <th>image</th>
+                            <th>Name</th>
+                            <th>Total Fee</th>
+                            <th>Discounted Fee</th>
+                            <th>Description</th>
+                            <th>Duration</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <!-- JS data will load here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../JavaScript/index.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Team</title>
+    <link rel="stylesheet" href="../CSS/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="heading">
+            <h1>Dashboard</h1>
+
+            <div class="div">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-bell"></i>
+                <i class="fa-regular fa-circle-user"></i>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="bar">
+
+        <div class="sidenav">
+
+            <a href="../HTML/index.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="../HTML/enrollment.html"><i class="fa-solid fa-user-plus"></i> Enrollment</a>
+            <a href="../HTML/student.html"><i class="fa-solid fa-graduation-cap"></i> Users</a>
+            <a href="../HTML/blogs.html"><i class="fa-solid fa-blog"></i> Blogs</a>
+            <a href="../HTML/team.html"><i class="fa-solid fa-users"></i> Team</a>
+            <a href="../HTML/courses.html"><i class="fa-solid fa-book"></i> Courses</a>
+
+        </div>
+
+        <div class="main">
+
+            <div class="tables">
+
+                <div class="tableHeading">
+                    <h4>Teams</h4>
+                    <a href="../HTML/teamform.html">Add Team Member</a>
+                </div>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Sr#</th>
+                            <th>Image</th>
+                            <th>Name</th>
+                            <th>Description</th>
+                            <th>Contact Number</th>
+                            <th>Email</th>
+                            <th>Action</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+                        <!-- JS data will load here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="" id="pop">
+        <div class="" id="popmanu">
+            <form id="teamForm">
+
+                <h2>Team Member Form</h2>
+
+                <label for="image">Image</label>
+                <input type="file" id="image">
+
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter name">
+
+                <label for="description">Description</label>
+                <textarea id="description" placeholder="Enter description"></textarea>
+
+                <label for="phone">Phone</label>
+                <input type="number" id="phone" placeholder="Enter phone number">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter email">
+
+                <button type="submit">Update Team</button>
+
+            </form>
+        </div>
+        <button id="closebtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+
+    <script src="../JavaScript/team.js"></script>
+</body>
+
+</html>

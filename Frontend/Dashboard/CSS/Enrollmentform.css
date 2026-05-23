@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    width: 100%;
+    background: #f4f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+#EnrollmentForm{
+    width: 100%;
+    max-width: 900px;
+    background: #fff;
+    margin-right: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#EnrollmentForm h5{
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #222;
+    border-left: 5px solid #0d6efd;
+    padding-left: 10px;
+}
+
+.personal{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.b{
+    display: flex;
+    flex-direction: column;
+}
+
+.b label{
+    font-size: 15px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .personal{
+        grid-template-columns: 1fr;
+    }
+
+    #EnrollmentForm{
+        padding: 20px;
+    }
+
+}

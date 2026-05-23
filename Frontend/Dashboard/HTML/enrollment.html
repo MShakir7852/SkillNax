@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skillnax || Enrollment</title>
+    <link rel="stylesheet" href="../CSS/index.css">
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <header>
+        <div class="heading">
+            <h1>Dashboard</h1>
+
+            <div class="div">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-bell"></i>
+                <i class="fa-regular fa-circle-user"></i>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- SIDEBAR + MAIN -->
+    <div class="bar">
+
+        <!-- SIDEBAR -->
+        <div class="sidenav">
+
+            <a href="../HTML/index.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="../HTML/enrollment.html"><i class="fa-solid fa-user-plus"></i> Enrollment</a>
+            <a href="../HTML/student.html"><i class="fa-solid fa-graduation-cap"></i> Users</a>
+            <a href="../HTML/blogs.html"><i class="fa-solid fa-blog"></i> Blogs</a>
+            <a href="../HTML/team.html"><i class="fa-solid fa-users"></i> Team</a>
+            <a href="../HTML/courses.html"><i class="fa-solid fa-book"></i> Courses</a>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="main">
+
+            <div class="tables">
+
+                <div class="tableHeading">
+                    <h4>Student Enrollment</h4>
+                    <a href="../HTML/Enrollmentform.html">Add Enrollment</a>
+                </div>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Sr#</th>
+                            <th>Name</th>
+                            <th>Phone</th>
+                            <th>Email</th>
+                            <th>Gender</th>
+                            <th>Course</th>
+                            <th>Payment</th>
+                            <th>Message</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="enrollmentTable">
+                        <!-- Data from JS -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="" id="pop">
+        <div class="" id="popmanu">
+            <form id="EnrollmentForm">
+                <h5>Personal Information</h5>
+
+                <div class="personal">
+
+                    <div class="b">
+                        <label>Fullname</label>
+                        <input type="text" id="fullname" placeholder="Enter fullname">
+                    </div>
+
+                    <div class="b">
+                        <label>Phone</label>
+                        <input type="text" id="phone" placeholder="+92 300-0000000">
+                    </div>
+
+                    <div class="b">
+                        <label>Email</label>
+                        <input type="email" id="email" placeholder="abc@gmail.com">
+                    </div>
+
+                    <div class="b">
+                        <label>Gender</label>
+                        <select id="gender">
+                            <option value="">Choose</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <h5>Course Details</h5>
+
+                <div class="personal">
+
+                    <div class="b">
+                        <label>Course</label>
+                        <select id="course">
+                            <option value="">Choose Course</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Graphic Designing">Graphic Designing</option>
+                            <option value="Digital Marketing">Digital Marketing</option>
+                            <option value="SEO">SEO</option>
+                            <option value="Wordpress">WordPress</option>
+                            <option value="Freelancing">Freelancing</option>
+                        </select>
+                    </div>
+
+                    <div class="b">
+                        <label>Payment</label>
+                        <select id="payment">
+                            <option value="">Choose Method</option>
+                            <option value="Jazzcash">JazzCash</option>
+                            <option value="Easypaisa">EasyPaisa</option>
+                            <option value="Banktransfer">Bank Transfer</option>
+                        </select>
+                    </div>
+
+                    <div class="b">
+                        <label>Message</label>
+                        <input type="text" id="message">
+                    </div>
+
+                </div>
+                <button type="submit" id="submitbtn">
+                    Submit
+                </button>
+
+            </form>
+        </div>
+        <button id="closebtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+
+    <script src="../JavaScript/enrollment.js"></script>
+    <script src="../JavaScript/enrollmentform.js"></script>
+
+</body>
+
+</html>

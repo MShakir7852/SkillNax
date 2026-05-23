@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Blogs</title>
+    <link rel="stylesheet" href="../CSS/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="heading">
+            <h1>Dashboard</h1>
+
+            <div class="div">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-bell"></i>
+                <i class="fa-regular fa-circle-user"></i>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="bar">
+
+        <div class="sidenav">
+
+            <a href="../HTML/index.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="../HTML/enrollment.html"><i class="fa-solid fa-user-plus"></i> Enrollment</a>
+            <a href="../HTML/student.html"><i class="fa-solid fa-graduation-cap"></i> Users</a>
+            <a href="../HTML/blogs.html"><i class="fa-solid fa-blog"></i> Blogs</a>
+            <a href="../HTML/team.html"><i class="fa-solid fa-users"></i> Team</a>
+            <a href="../HTML/courses.html"><i class="fa-solid fa-book"></i> Courses</a>
+
+        </div>
+
+        <div class="main">
+
+            <div class="tables">
+
+                <div class="tableHeading">
+                    <h4>Blogs</h4>
+                    <a href="../HTML/blogForm.html">Add Blog</a>
+                </div>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Sr#</th>
+                            <th>Image</th>
+                            <th>Title</th>
+                            <th>Date</th>
+                            <th>Description</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <!-- JS data will load here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="" id="pop">
+        <div class="" id="popmanu">
+            <form id="blogForm">
+                <h2>Blog Form</h2>
+
+                <label for="title">Title:</label>
+                <input type="text" id="title" placeholder="Blog Title" required>
+                <img id="imagePreview" src="" alt="Image Preview" style="max-width: 200px; max-height: 200px;">
+
+                <input type="file" id="image" placeholder="Image URL (e.g. image.jpg)" required>
+                <!-- <input type="date" id="date" required> -->
+
+                <textarea id="description" placeholder="Description" required></textarea>
+
+                <button type="submit">Update Blog</button>
+
+            </form>
+        </div>
+        <button id="closebtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    
+
+
+    <script src="../JavaScript/blogs.js"></script>
+</body>
+
+</html>

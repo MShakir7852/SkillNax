@@ -1,0 +1,354 @@
+/* ===== ENROLLMENT SECTION ===== */
+
+body {
+    background-image: url(../images/Brillio’s\ Hi-Tech\ Consulting\ That\ Drives\ Innovation.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.Enrollent {
+    padding: 40px 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.Enrollent h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 6px;
+}
+
+.Enrollent>p {
+    text-align: center;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* ── Two-column grid ── */
+.Enrollent .Box {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 20px;
+    align-items: start;
+    width: 100%;
+}
+
+/* ── Left column: info stack ── */
+.Enrollent .Box .box1 {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+}
+
+/* Shared info box */
+.Enrollent .Box .box1 .bx1 {
+    border-radius: 12px;
+    padding: 20px 22px;
+    border: 1px solid rgba(10, 107, 109, 0.12);
+    box-shadow: none;
+    margin-bottom: 0;
+    height: auto;
+    box-sizing: border-box;
+}
+
+/* Light info box */
+.Enrollent .Box .box1 .bx1 {
+    background-color: #ffffff;
+}
+
+/* Dark / teal info box */
+.Enrollent .Box .box1 .box12 {
+    background: linear-gradient(135deg, #074f51 0%, #0a6b6d 100%);
+    color: #e8f4f8;
+    border-color: transparent;
+    margin-top: 0;
+}
+
+.Enrollent .Box .box1 .bx1 h2,
+.Enrollent .Box .box1 .box12 h2 {
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    margin: 0 0 12px;
+}
+
+.Enrollent .Box .box1 .bx1 h2 {
+    color: #0d2b2e;
+}
+
+.Enrollent .Box .box1 .box12 h2 {
+    color: #a8e8ec;
+}
+
+.Enrollent .Box .box1 .bx1 ul,
+.Enrollent .Box .box1 .box12 ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.Enrollent .Box .box1 .bx1 ul li,
+.Enrollent .Box .box1 .box12 ul li {
+    list-style: none;
+    font-size: 13px;
+    line-height: 1.55;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.Enrollent .Box .box1 .bx1 ul li {
+    color: #4a7070;
+}
+
+.Enrollent .Box .box1 .box12 ul li {
+    color: #c8e8ee;
+}
+
+/* Bullet dots */
+.Enrollent .Box .box1 .bx1 ul li::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #0a6b6d;
+    flex-shrink: 0;
+    margin-top: 5px;
+}
+
+.Enrollent .Box .box1 .box12 ul li::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #00c2e0;
+    flex-shrink: 0;
+    margin-top: 5px;
+}
+
+/* Stats grid inside dark box */
+.Enrollent .Box .box1 .box12 .stats-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.Enrollent .Box .box1 .box12 .stats-row .stat-chip {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 10px 8px;
+    text-align: center;
+}
+
+.Enrollent .Box .box1 .box12 .stats-row .stat-chip .stat-num {
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.Enrollent .Box .box1 .box12 .stats-row .stat-chip .stat-lbl {
+    display: block;
+    font-size: 11px;
+    color: #a8e8ec;
+    margin-top: 2px;
+}
+
+/* ── Right column: form card ── */
+.Enrollent .Box .box1 form {
+    background-color: #ffffff;
+    border: 1px solid rgba(10, 107, 109, 0.12);
+    border-radius: 14px;
+    padding: 28px 26px;
+    box-shadow: none;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+.Enrollent .Box .box1 form .form-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #0d2b2e;
+    margin: 0 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.Enrollent .Box .box1 form .form-title i {
+    font-size: 18px;
+    color: #0a6b6d;
+}
+
+/* Section labels */
+.Enrollent .Box .box1 form h5 {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: #0a6b6d;
+    margin: 16px 0 10px;
+    text-align: left;
+}
+
+/* Field groups */
+.Enrollent .Box .box1 form .personal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    justify-content: unset;
+    align-items: unset;
+    flex-wrap: unset;
+}
+
+.Enrollent .Box .box1 form .personal .b {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.Enrollent .Box .box1 form .personal .b.full {
+    grid-column: 1 / -1;
+}
+
+.Enrollent .Box .box1 form .personal .b label {
+    font-size: 11px;
+    color: #4a7070;
+    font-weight: 500;
+}
+
+/* Inputs, selects, textarea */
+.Enrollent .Box .box1 form .b input,
+.Enrollent .Box .box1 form .b select,
+.Enrollent .Box .box1 form .b textarea {
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    padding: 9px 12px;
+    border: 1px solid rgba(10, 107, 109, 0.25);
+    border-radius: 8px;
+    background-color: #f5fafa;
+    color: #0d2b2e;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    appearance: auto;
+}
+
+.Enrollent .Box .box1 form .b input:focus,
+.Enrollent .Box .box1 form .b select:focus,
+.Enrollent .Box .box1 form .b textarea:focus {
+    border-color: #0a6b6d;
+    box-shadow: 0 0 0 3px rgba(10, 107, 109, 0.12);
+    background-color: #ffffff;
+}
+
+.Enrollent .Box .box1 form .b input::placeholder,
+.Enrollent .Box .box1 form .b textarea::placeholder {
+    color: #a8c8d4;
+    font-size: 13px;
+}
+
+.Enrollent .Box .box1 form .b textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.Enrollent .Box .box1 form .b #gender {
+    padding: 9px 12px;
+}
+
+/* Submit button */
+.Enrollent .Box .box1 form button[type="submit"],
+.Enrollent .Box .box1 form .btn-submit {
+    margin-top: 20px;
+    padding: 11px 0;
+    width: 100%;
+    background: linear-gradient(135deg, #0a6b6d 0%, #074f51 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: opacity 0.2s, transform 0.15s;
+}
+
+.Enrollent .Box .box1 form button[type="submit"]:hover,
+.Enrollent .Box .box1 form .btn-submit:hover {
+    opacity: 0.88;
+    transform: translateY(-1px);
+}
+
+.Enrollent .Box .box1 form button[type="submit"] i,
+.Enrollent .Box .box1 form .btn-submit i {
+    font-size: 16px;
+}
+
+/* Privacy note */
+.Enrollent .Box .box1 form .privacy-note {
+    font-size: 11px;
+    color: #7a9a9c;
+    line-height: 1.5;
+    margin-top: 12px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.Enrollent .Box .box1 form .privacy-note i {
+    font-size: 13px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .Enrollent .Box {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .Enrollent {
+        padding: 30px 14px;
+    }
+
+    .Enrollent h1 {
+        font-size: 22px;
+    }
+
+    .Enrollent .Box .box1 form {
+        padding: 20px 16px;
+    }
+
+    .Enrollent .Box .box1 form .personal {
+        grid-template-columns: 1fr;
+    }
+
+    .Enrollent .Box .box1 form .personal .b.full {
+        grid-column: 1;
+    }
+
+    .Enrollent .Box .box1 .box12 .stats-row {
+        grid-template-columns: 1fr 1fr;
+    }
+}
